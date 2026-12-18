@@ -1,6 +1,7 @@
 # Segmentasi Individu pada Data Sensus *Adult*: Gower–PAM vs K-prototypes
 
 **Final Project Unsupervised Machine Learning (USML)** · S1 Sains Analitika dan Data (SADA) · Semester Gasal 2026/2027
+
 Kelompok: **3**
 
 > **Ringkasan.** Kami mengelompokkan 5.000 individu dari data Sensus AS (*Adult*) berdasarkan 8 variabel demografi, sosial, dan ekonomi bertipe campuran, lalu membandingkan dua metode clustering untuk data campuran: **Gower–PAM** dan **K-prototypes**. Solusi yang direkomendasikan adalah **Gower–PAM dengan k = 4**. Solusi ini menghasilkan empat segmen yang stabil dan mudah ditafsirkan.
@@ -102,7 +103,7 @@ Silhouette hanya dipakai untuk memilih k **di dalam** satu metode. Antarmetode, 
 | ARI subsampel, rata-rata (min) | 0,924 (0,881) | 0,888 (0,777) | 0,924 (0,806) |
 | Jaccard cluster terlemah | 0,888 | 0,753 | 0,932 |
 | Cluster terkecil | 988 | 403 | 1.413 |
-| Profil | Tajam: tahap hidup × pekerjaan × penghasilan | Segmen inti dipecah lagi, ada cluster "Unknown" | Didominasi usia dan pendidikan |
+| Profil | Tahap hidup × pekerjaan × penghasilan | Segmen inti dipecah lagi, ada cluster "Unknown" | Didominasi usia dan pendidikan |
 
 Hal penting dari tabel ini:
 - **Silhouette tidak bisa memilih metode.** Tiap metode hanya unggul di ruang jaraknya sendiri.
@@ -120,27 +121,24 @@ Hal penting dari tabel ini:
 
 ### Seberapa kuat strukturnya?
 
-- **Dibandingkan data acak:** pada data yang kolomnya diacak (sehingga tidak punya cluster), silhouette rata-ratanya 0,128. Data asli mencapai 0,189 dan selalu lebih tinggi di semua 10 ulangan. Artinya struktur cluster **nyata, tetapi tambahannya kecil**.
+- **Dibandingkan data acak:** pada data yang kolomnya diacak, silhouette rata-ratanya 0,128. Data asli mencapai 0,189 dan selalu lebih tinggi di semua 10 ulangan. Artinya struktur cluster nyata, tetapi tambahannya kecil.
 - **Keanggotaan per segmen:** ±12% individu memiliki silhouette negatif. C2 dan C3 paling jelas, sedangkan C0 paling kabur (21% negatif).
 - **Generalisasi:** ke-48.790 individu ditempatkan ke medoid terdekat. Proporsi tiap segmen bergeser paling banyak 1,4 poin persen dibanding sampel.
 
 ## 6. Rekomendasi dan Keterbatasan
 
-**Rekomendasi: Gower–PAM, k = 4.** Alasannya:
+**Rekomendasi: Gower–PAM, k = 4.** 
+
+Alasan:
 - Solusi ini paling sesuai dengan tujuan segmentasi sosial ekonomi.
 - Hasilnya paling stabil di dalam PAM dan deterministik.
 - Medoid tiap segmen adalah individu nyata, sehingga mudah dikomunikasikan.
 - Hasilnya berlaku pada seluruh data, bukan hanya sampel.
 
-K-prototypes tetap merupakan alternatif yang sah jika tujuannya segmentasi berdasarkan tahap usia. Solusi k = 7 bisa dilaporkan sebagai rincian eksploratif.
-
-**Contoh pemanfaatan:**
-- Pelatihan dan jenjang karier untuk C3.
-- Peningkatan pendapatan atau sertifikasi untuk C0.
-- Analisis ketimpangan pendapatan, misalnya C2 dibandingkan segmen lain.
+K-prototypes tetap merupakan alternatif yang sah jika tujuannya segmentasi berdasarkan tahap usia.
 
 **Keterbatasan:**
-- **Struktur lemah.** Segmen dibaca sebagai tipologi kasar, dan individu di perbatasan sebaiknya ditandai "ambigu".
+- **Struktur lemah.** Segmen dibaca sebagai tipologi kasar, dan individu di perbatasan ditandai "ambigu".
 - **Jarak Gower didominasi `occupation` dan `relationship` (±50%).** Usia, pendidikan, dan jam kerja hanya menyumbang ±16%.
 - **Informasi gender masuk kembali lewat `relationship`.** C0 dan C2 terdiri dari ±86–88% laki-laki. Karena itu, segmen tidak boleh dipakai untuk membedakan perlakuan berdasarkan jenis kelamin.
 - **Rentang γ terbatas.** γ hanya diuji pada {0,25; 0,5; 1}, dan nilai terpilih ada di batas atas rentang.
@@ -204,7 +202,7 @@ jupyter notebook "Final Project_USML.ipynb"
   - Menyesuaikan notebook agar dapat dijalankan dari repositori.
   - Merevisi README.
   - Membantu menyunting interpretasi EDA.
-  - Menyusun kerangka analisis.
+  - Membantu enyusun kerangka analisis.
 
 Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
 
