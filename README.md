@@ -41,6 +41,8 @@ Kelompok: **3**
 | Inessa Regina Angelica Munda | 5052241037 | Perbandingan pendekatan: matriks jarak Gower, Gower–PAM, K-prototypes, pemilihan k dan γ |
 | Ghisele Valerin Sharent Milano | 5052241005 | Evaluasi dan interpretasi, rekomendasi |
 
+Infografis disusun bersama oleh seluruh anggota
+
 ## 3. Data
 
 - **Dataset:** *Adult* (Census Income), UCI Machine Learning Repository: <https://archive.ics.uci.edu/dataset/2/adult> (Becker & Kohavi, 1996). Data berasal dari Sensus AS tahun 1994.
