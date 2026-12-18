@@ -3,9 +3,7 @@
 **Final Project Unsupervised Machine Learning (USML)** · S1 Sains Analitika dan Data (SADA) · Semester Gasal 2026/2027
 Kelompok: **3**
 
-> **Ringkasan.** Kami mengelompokkan 5.000 individu dari data Sensus AS (*Adult*) berdasarkan 8 variabel demografi, sosial, dan ekonomi bertipe campuran, lalu membandingkan dua metode clustering untuk data campuran: **Gower–PAM** dan **K-prototypes**. Solusi yang direkomendasikan adalah **Gower–PAM dengan k = 4**. Solusi ini menghasilkan empat segmen yang stabil dan mudah ditafsirkan. Strukturnya nyata, tetapi lemah (silhouette 0,189), sehingga segmen sebaiknya dibaca sebagai **tipologi kasar**.
-
-![Ringkasan solusi akhir Gower–PAM k = 4](ringkasan_k4.png)
+> **Ringkasan.** Kami mengelompokkan 5.000 individu dari data Sensus AS (*Adult*) berdasarkan 8 variabel demografi, sosial, dan ekonomi bertipe campuran, lalu membandingkan dua metode clustering untuk data campuran: **Gower–PAM** dan **K-prototypes**. Solusi yang direkomendasikan adalah **Gower–PAM dengan k = 4**. Solusi ini menghasilkan empat segmen yang stabil dan mudah ditafsirkan.
 
 ---
 
