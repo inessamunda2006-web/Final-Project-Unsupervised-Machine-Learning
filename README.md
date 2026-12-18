@@ -139,9 +139,11 @@ K-prototypes tetap merupakan alternatif yang sah jika tujuannya segmentasi berda
 
 **Keterbatasan:**
 - **Struktur lemah.** Segmen dibaca sebagai tipologi kasar, dan individu di perbatasan ditandai "ambigu".
+- **Ras dan asal negara tidak dicakup.** `race` dan `native_country` dikeluarkan karena sangat timpang.
+- **Gender terwakili sebagian**: lewat `relationship` hanya untuk yang menikah (Husband/Wife)
 - **Jarak Gower didominasi `occupation` dan `relationship` (±50%).** Usia, pendidikan, dan jam kerja hanya menyumbang ±16%.
 - **γ dipilih dengan silhouette Gower**, ukuran yang cenderung memilih γ terbesar karena jarak K-prototypes makin mirip Gower saat γ naik sehingga mungkin terjadi bias
-- **Rentang γ terbatas.** γ hanya diuji pada {0,25; 0,5; 1}, dan nilai terpilih ada di batas atas rentang.
+- **Pemilihan γ terbatas.** diuji pada {0,25; 0,5; 1}, dipilih dengan silhouette Gower yang memihak γ besar dan terpilih di batas atas.
 - **Tanpa bobot sampling.** Clustering tidak memakai `fnlwgt`, sehingga proporsi segmen menggambarkan data, bukan populasi AS.
 - **Data tahun 1994.** Kesesuaian segmen dengan kondisi saat ini perlu diperiksa dengan data baru. Batas >50K juga sudah tidak setara nilainya karena inflasi.
 
