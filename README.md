@@ -72,4 +72,10 @@ Dependensi dengan versi tetap tercantum di `requirements.txt`: numpy 1.26.4, pan
 - Menyesuaikan notebook agar dapat dijalankan dari repositori.
 - Membantu merevisi README.
 
+**Cara verifikasi:**
+- Fungsi jarak Gower yang ditulis sendiri dicocokkan dengan library `gower` (selisih maksimum ~3e-8).
+- Biaya K-prototypes yang dihitung manual dicocokkan dengan `cost_` dari `kmodes` (18.574,47).
+- Angka di README dan infografis dicocokkan dengan output notebook.
+- Setiap saran AI didiskusikan oleh tim, dan keputusan analisis diambil oleh tim.
+
 Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
